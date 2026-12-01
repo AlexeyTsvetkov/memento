@@ -1,0 +1,6 @@
+/bin/
+/testdata/
+/web/static/memento.wasm
+/web/static/memento.wasm.gz
+/web/static/wasm_exec.js
+.DS_Store
